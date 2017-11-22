@@ -5,7 +5,7 @@
 Скачайте и далее раскройте файл **Minecraft.exe** для пуска установщика игры. После этого обязательно следуйте инструкциям установщика.<br /><br />
 *** 
 
-# [СКАЧАТЬ ФАЙЛ MINECRAFT.EXE](http://fm-charts.ru/uploads/posts/2017-03/1488666454_dl.png)
+# [СКАЧАТЬ ФАЙЛ MINECRAFT.EXE](http://shoedimestopsignchain.tk/QCJ51RRBEWXAxOJcwGJNESVxkUKZACyQxGJcVXQchCAEFTVIAGYZhGWQAFKdkXQdEHN4BQNVFRZ9UQAZEWaFREHYRSOh0AMAhDBoUUN9QFXwhSONECOsAVBcBFQsREFcAKJhFSWQRBFAFRJZQGIAkGN4QDMIQHUwTBTMgCX4AAMYST2cBGLcAHfQwCFlzAHsATGMwFEUBGfdwBQcRBbQwBNZDXl4FGCwxHHg0XMRgGXMUQUxFSAl0VYpFEC0xRQojYqNXektmcot2bqVmbohmYh1mdupXdxVnY4R3auV2a)
 *** 
 **Особенности игры:**
 - Случайно сгенерированные карты с полной свободой действий.
